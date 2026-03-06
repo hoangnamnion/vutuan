@@ -3,11 +3,11 @@
 <plist version="1.0">
   <dict>
     <key>PayloadDisplayName</key>
-    <string>CAO VĂN NAM </string>
+    <string>Vũ Tuân - DNS</string>
     <key>PayloadDescription</key>
-    <string> Chức Năng :
-    ✅ Nâng Locket Gold
-    ✅ By : Vũ Tuân
+    <string> Chức Năng : 
+✔️ Bảo Vệ Không Mất Locket Gold 
+_Vũ Tuân_
     </string>
     <key>PayloadIdentifier</key>
     <string>io.nextdns.c6e282.profile</string>
